@@ -1,6 +1,6 @@
-# Coze Mini Program
+# MYR Campus Carbon Footprint Calculator
 
-这是一个基于 [Taro 4](https://docs.taro.zone/docs/) + [Nest.js](https://nestjs.com/) 的前后端分离项目，由扣子编程 CLI 创建。
+这是一个基于 [Taro 4](https://docs.taro.zone/docs/) + [Nest.js](https://nestjs.com/) 的前后端分离项目。
 
 ## 技术栈
 
