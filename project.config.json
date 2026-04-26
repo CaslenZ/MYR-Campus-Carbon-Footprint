@@ -1,0 +1,16 @@
+{
+  "miniprogramRoot": "./dist",
+  "projectname": "穆洋人校园碳足迹",
+  "description": "穆洋人校园碳足迹 - 旧物回收碳足迹计算小程序",
+  "appid": "wx0799c5785970f057",
+  "setting": {
+    "urlCheck": false,
+    "es6": false,
+    "enhance": false,
+    "compileHotReLoad": false,
+    "postcss": false,
+    "minified": false
+  },
+  "compileType": "miniprogram",
+  "packOptions": { "ignore": [{ "type": "folder", "value": "./assets" }] }
+}
